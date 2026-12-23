@@ -21,7 +21,7 @@ Coleção de exercícios práticos de linha de comando em Python focados em refo
 ## Como executar qualquer exercício
 
 ```bash
-git clone [https://github.com/Lusmila-Perez/practicas-python-cli.git](https://github.com/Lusmila-Perez/practicas-python-cli.git)
+git clone https://github.com/Lusmila-Perez/practicas-python-cli.git
 cd practicas-python-cli
 python 01_adivinar_numero/adivinar_numero.py
 ```
@@ -41,9 +41,8 @@ Colección de ejercicios prácticos de consola en Python enfocados en reforzar l
 | 02 | Contador de palabras | `02_contador_palabras/` | Lectura de archivos (`UTF-8`), `try/except`, `re`, `Counter` y archivos vacíos |
 
 ## Cómo ejecutar cualquier ejercicio
-
 ```bash
-git clone [https://github.com/Lusmila-Perez/practicas-python-cli.git](https://github.com/Lusmila-Perez/practicas-python-cli.git)
+git clone https://github.com/Lusmila-Perez/practicas-python-cli.git
 cd practicas-python-cli
 python 01_adivinar_numero/adivinar_numero.py
 ```
