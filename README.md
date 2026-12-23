@@ -22,7 +22,7 @@ Coleção de exercícios práticos de linha de comando em Python focados em refo
 
 ```bash
 git clone https://github.com/Lusmila-Perez/practicas-python-cli.git
-cd practicas-python-cli
+cd praticas-python-cli
 python 01_adivinar_numero/adivinar_numero.py
 ```
 *(Em alguns sistemas, pode ser `python3 01_adivinar_numero/adivinar_numero.py`. Para o segundo exercício, use `python 02_contador_palabras/contar_palabras.py`.)*
@@ -43,7 +43,7 @@ Colección de ejercicios prácticos de consola en Python enfocados en reforzar l
 ## Cómo ejecutar cualquier ejercicio
 ```bash
 git clone https://github.com/Lusmila-Perez/practicas-python-cli.git
-cd practicas-python-cli
+cd praticas-python-cli
 python 01_adivinar_numero/adivinar_numero.py
 ```
 *(En algunos sistemas, puede ser `python3 01_adivinar_numero/adivinar_numero.py`. Para el segundo ejercicio, usa `python 02_contador_palabras/contar_palabras.py`.)*
