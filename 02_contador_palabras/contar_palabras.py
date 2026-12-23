@@ -1,5 +1,4 @@
 """Programa CLI para contar palabras en un archivo de texto.
-
 Solicita la ruta, valida entradas y codificación, calcula el total de
 palabras y muestra el top 10 de frecuencias.
 """
