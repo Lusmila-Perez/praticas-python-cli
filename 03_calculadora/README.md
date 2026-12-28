@@ -7,7 +7,7 @@
 ---
 
 # 🇧🇷 Português
-# 03 — Calculadora CLI
+# 03 — Calculadora
 
 Script interativo de linha de comando em Python para realizar operações matemáticas básicas (`+`, `-`, `*`, `/` ou por nome) em loop até o usuário digitar `salir` ou interromper com `Ctrl+C`, sem dependências externas.
 
@@ -21,7 +21,7 @@ Script interativo de linha de comando em Python para realizar operações matem�
 ```bash
 git clone [https://github.com/Lusmila-Perez/praticas-python-cli.git](https://github.com/Lusmila-Perez/praticas-python-cli.git)
 cd praticas-python-cli
-python 03_calculadora_cli/calculadora.py
+python 03_calculadora/calculadora.py
 ```
 
 ## Exemplos de uso
@@ -33,7 +33,7 @@ python 03_calculadora_cli/calculadora.py
 ---
 
 # 🇪🇸 Español
-# 03 — Calculadora CLI
+# 03 — Calculadora
 
 Script interactivo de línea de comandos en Python para ejecutar operaciones matemáticas básicas (`+`, `-`, `*`, `/` o por nombre) en bucle hasta escribir `salir` o interrumpir con `Ctrl+C`, sin librerías externas.
 
@@ -47,7 +47,7 @@ Script interactivo de línea de comandos en Python para ejecutar operaciones mat
 ```bash
 git clone [https://github.com/Lusmila-Perez/praticas-python-cli.git](https://github.com/Lusmila-Perez/praticas-python-cli.git)
 cd praticas-python-cli
-python 03_calculadora_cli/calculadora.py
+python 03_calculadora/calculadora.py
 ```
 
 ## Ejemplos de uso
