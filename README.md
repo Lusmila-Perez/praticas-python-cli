@@ -17,17 +17,17 @@ Coleção de exercícios práticos de linha de comando em Python focados em refo
 | :--- | :--- | :--- | :--- |
 | 01 | Adivinhar o número | `01_adivinar_numero/` | Laços, `random`, validação de faixa, `ValueError` e `KeyboardInterrupt` |
 | 02 | Contador de palavras | `02_contador_palabras/` | Leitura de arquivos (`UTF-8`), `try/except`, `re`, `Counter` e arquivos vazios |
+| 03 | Calculadora | `03_calculadora/` | Dicionário de funções, normalização de texto, `float`, `ZeroDivisionError` e `KeyboardInterrupt` |
 
 ## Como executar qualquer exercício
 
 ```bash
-git clone https://github.com/Lusmila-Perez/practicas-python-cli.git
+git clone [https://github.com/Lusmila-Perez/practicas-python-cli.git](https://github.com/Lusmila-Perez/practicas-python-cli.git)
 cd praticas-python-cli
 python 01_adivinar_numero/adivinar_numero.py
-```
-*(Em alguns sistemas, pode ser `python3 01_adivinar_numero/adivinar_numero.py`. Para o segundo exercício, use `python 02_contador_palabras/contar_palabras.py`.)*
 
 ---
+
 # 🇪🇸 Español
 # Prácticas de Python CLI
 
@@ -39,11 +39,11 @@ Colección de ejercicios prácticos de consola en Python enfocados en reforzar l
 | :--- | :--- | :--- | :--- |
 | 01 | Adivinar el número | `01_adivinar_numero/` | Bucles, `random`, validación de rango, `ValueError` y `KeyboardInterrupt` |
 | 02 | Contador de palabras | `02_contador_palabras/` | Lectura de archivos (`UTF-8`), `try/except`, `re`, `Counter` y archivos vacíos |
+| 03 | Calculadora | `03_calculadora/` | Diccionario de funciones, normalización de texto, `float`, `ZeroDivisionError` y `KeyboardInterrupt` |
 
 ## Cómo ejecutar cualquier ejercicio
+
 ```bash
-git clone https://github.com/Lusmila-Perez/practicas-python-cli.git
+git clone [https://github.com/Lusmila-Perez/practicas-python-cli.git](https://github.com/Lusmila-Perez/practicas-python-cli.git)
 cd praticas-python-cli
 python 01_adivinar_numero/adivinar_numero.py
-```
-*(En algunos sistemas, puede ser `python3 01_adivinar_numero/adivinar_numero.py`. Para el segundo ejercicio, usa `python 02_contador_palabras/contar_palabras.py`.)*
