@@ -1,4 +1,4 @@
-#Calculadora CLI simple con bucle interactivo y manejo de errores.
+#Calculadora simple con bucle interactivo y manejo de errores.
 
 
 def sumar(a: float, b: float) -> float:
