@@ -34,7 +34,7 @@ OPERACIONES = {
 
 
 def calculadora() -> None:
-    print("Calculadora CLI. Escribe 'salir' para terminar.")
+    print("Calculadora. Escribe 'salir' para terminar.")
 
     try:
         while True:
