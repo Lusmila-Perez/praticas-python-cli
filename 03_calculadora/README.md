@@ -7,7 +7,7 @@
 ---
 
 # 🇧🇷 Português
-# Calculadora
+# 03 — Calculadora
 
 Script interativo de linha de comando em Python para realizar operações matemáticas básicas (`+`, `-`, `*`, `/` ou por nome) em loop até o usuário digitar `salir` ou interromper com `Ctrl+C`, sem dependências externas.
 
@@ -33,7 +33,7 @@ python 03_calculadora/calculadora.py
 ---
 
 # 🇪🇸 Español
-# Calculadora
+# 03 — Calculadora
 
 Script interactivo de línea de comandos en Python para ejecutar operaciones matemáticas básicas (`+`, `-`, `*`, `/` o por nombre) en bucle hasta escribir `salir` o interrumpir con `Ctrl+C`, sin librerías externas.
 
