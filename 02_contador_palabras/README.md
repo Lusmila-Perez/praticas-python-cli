@@ -7,7 +7,7 @@
 ---
 
 # 🇧🇷 Português
-# Contador de Palavras
+# 02 — Contador de Palavras
 
 Exercício prático de console em Python desenvolvido para reforçar leitura de arquivos, tratamento de erros, expressões regulares e contagem de frequências. O programa solicita o caminho de um arquivo de texto (`.txt`), calcula o total de palavras e exibe as 10 palavras mais frequentes.
 
@@ -34,7 +34,7 @@ python contar_palabras.py
 *(Em alguns sistemas, pode ser `python3 contar_palabras.py`.)*
 
 # 🇪🇸 Español
-# Contador de Palabras
+# 02 — Contador de Palabras
 
 Ejercicio práctico de consola en Python desarrollado para reforzar lectura de archivos, manejo de errores, expresiones regulares y conteo de frecuencias. El programa solicita la ruta de un archivo de texto (`.txt`), calcula el total de palabras y muestra las 10 palabras más frecuentes.
 
