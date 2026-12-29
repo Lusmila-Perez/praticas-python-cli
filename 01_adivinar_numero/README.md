@@ -7,7 +7,7 @@
 ---
 
 # 🇧🇷 Português
-# Adivinhar o Número
+# 01 — Adivinhar o Número
 
 Exercício prático de console em Python desenvolvido para reforçar fundamentos de programação (laços de repetição, condicionais, tratamento de erros e geração de números aleatórios). O jogo consiste em adivinhar um número secreto de **1 a 100**, recebendo dicas se o número procurado é **maior** ou **menor**.
 
@@ -33,7 +33,7 @@ python adivinar_numero.py
 *(Em alguns sistemas, pode ser `python3 adivinar_numero.py`.)*
 
 # 🇪🇸 Español
-# Adivinar el Número
+# 01 — Adivinar el Número
 
 Ejercicio práctico de consola en Python desarrollado para reforzar fundamentos de programación (bucles, condicionales, manejo de errores y generación de números aleatorios). El juego consiste en adivinar un número secreto del **1 al 100**, recibiendo pistas de si el número buscado es **mayor** o **menor**.
 
